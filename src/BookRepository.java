@@ -7,4 +7,5 @@ public interface BookRepository {
     // басқа әдістер
 
     // жою
+    void deleteById(int id);
 }
