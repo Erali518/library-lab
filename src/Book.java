@@ -7,6 +7,6 @@ public class Book {
 
     // getters
     public String getTitle() {
-        return title.toUpperCase();
+        return title == null || title.isBlank() ? "Атаусыз" : title.trim().toUpperCase();
     }
 }
