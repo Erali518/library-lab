@@ -16,4 +16,9 @@ public class BookService {
     }
 
     // сұрыптау
+    public List<Book> sortByTitle() {
+        List<Book> sorted = new ArrayList<>(books);
+        sorted.sort(Comparator.comparing(Book::getTitle));
+        return sorted;
+    }
 }
