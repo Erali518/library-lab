@@ -10,7 +10,7 @@ public class BookService {
     public List<Book> search(String text) {
         List<Book> result = new ArrayList<>();
         for (Book b : books) {
-            if (b.getTitle().contains(text)) result.add(b);
+            if (b.getTitle().toLowerCase().contains(text.toLowerCase())) result.add(b);
         }
         return result;
     }
