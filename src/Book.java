@@ -7,6 +7,6 @@ public class Book {
 
     // getters
     public String getTitle() {
-        return title;
+        return title.toUpperCase();
     }
 }
