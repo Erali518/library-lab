@@ -1,5 +1,5 @@
 public class Book {
-    public String title;
+    private String title;
 
     public Book(String title) {
         this.title = title;
